@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Morrow Plugins",
+    "vi": "Plugin Morrow"
+  },
+  "description": {
+    "en": "Official standalone plugins maintained for Morrow.",
+    "vi": "Các plugin độc lập chính thức dành cho Morrow."
+  },
+  "metadata": {
+    "categories": {
+      "assistant": {
+        "title": {
+          "en": "Assistant",
+          "vi": "Trợ lý"
+        }
+      },
+      "desktop": {
+        "title": {
+          "en": "Desktop",
+          "vi": "Màn hình"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@huytech/morrow-proactive-assistant",
+      "title": {
+        "en": "Morrow Follow-ups",
+        "vi": "Theo dõi chủ động"
+      },
+      "description": {
+        "en": "Tracks unresolved commitments across conversations and delivers lightweight reminders without adding Session turns.",
+        "vi": "Theo dõi việc chưa hoàn tất giữa các cuộc trò chuyện và nhắc việc nhẹ mà không tạo thêm lượt chat."
+      },
+      "icon": "plugin-icons/proactive-assistant.svg",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-next",
+        "directory": "plugins/proactive-assistant"
+      },
+      "metadata": {
+        "category": "assistant"
+      },
+      "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1797583303,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-next",
+            "commit": "686948d1bb41c2f36a760ef4ec1571e4dc794b97",
+            "path": "plugins/proactive-assistant"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-pet-notify",
+      "title": {
+        "en": "Morrow Pet",
+        "vi": "Thú cưng Morrow"
+      },
+      "description": {
+        "en": "A lightweight Windows desktop companion for Morrow activity and reminder notifications.",
+        "vi": "Trợ lý nhỏ trên màn hình Windows hiển thị trạng thái hoạt động và thông báo nhắc việc của Morrow."
+      },
+      "icon": "plugin-icons/pet-notify.svg",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-next",
+        "directory": "plugins/pet-notify"
+      },
+      "metadata": {
+        "category": "desktop"
+      },
+      "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1797583303,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-next",
+            "commit": "686948d1bb41c2f36a760ef4ec1571e4dc794b97",
+            "path": "plugins/pet-notify"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    }
+  ]
+}
